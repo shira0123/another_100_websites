@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Golden Crust | Baked with Love Since 1998</title>
+<meta name="description" content="Artisan sourdough, French pastries, custom cakes, and seasonal specialties.">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--c1:#D4A574;--c2:#2C1810;--font:'Playfair Display',sans-serif}
+body{font-family:var(--font);background:var(--c2);color:#e0e0e0;overflow-x:hidden}
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;width:600px;height:600px;background:radial-gradient(circle,var(--c1) 0%,transparent 70%);opacity:.15;top:-200px;right:-200px;border-radius:50%;animation:float 8s ease-in-out infinite}
+.hero::after{content:'';position:absolute;width:400px;height:400px;background:radial-gradient(circle,var(--c1) 0%,transparent 70%);opacity:.1;bottom:-100px;left:-100px;border-radius:50%;animation:float 6s ease-in-out infinite reverse}
+@keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(30px,-30px)}}
+.emoji{font-size:4rem;margin-bottom:1.5rem;animation:bounce 2s ease-in-out infinite}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-15px)}}
+h1{font-size:clamp(2.5rem,8vw,5rem);background:linear-gradient(135deg,var(--c1),#fff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:1rem;line-height:1.1}
+.tagline{font-size:clamp(1rem,3vw,1.5rem);color:var(--c1);margin-bottom:1.5rem;opacity:.9;letter-spacing:2px;text-transform:uppercase}
+.desc{max-width:600px;font-size:1.1rem;line-height:1.8;color:#aaa;margin-bottom:2.5rem}
+.cta{display:inline-block;padding:1rem 3rem;background:linear-gradient(135deg,var(--c1),color-mix(in srgb,var(--c1) 70%,#fff));color:var(--c2);font-weight:700;text-decoration:none;border-radius:50px;font-size:1.1rem;transition:all .3s;box-shadow:0 4px 25px color-mix(in srgb,var(--c1) 40%,transparent)}
+.cta:hover{transform:translateY(-3px);box-shadow:0 8px 35px color-mix(in srgb,var(--c1) 60%,transparent)}
+.features{padding:6rem 2rem;background:color-mix(in srgb,var(--c2) 95%,#fff)}
+.features h2{text-align:center;font-size:2.5rem;margin-bottom:3rem;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2rem;max-width:1100px;margin:0 auto}
+.card{background:color-mix(in srgb,var(--c2) 80%,#fff);border:1px solid color-mix(in srgb,var(--c1) 20%,transparent);border-radius:16px;padding:2.5rem;text-align:center;transition:all .3s}
+.card:hover{transform:translateY(-8px);border-color:var(--c1);box-shadow:0 12px 40px color-mix(in srgb,var(--c1) 15%,transparent)}
+.card h3{color:var(--c1);font-size:1.3rem;margin-bottom:.8rem}
+.card p{color:#999;line-height:1.6}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2rem;max-width:900px;margin:4rem auto;padding:0 2rem}
+.stat{text-align:center;padding:2rem}
+.stat .num{font-size:3rem;font-weight:700;color:var(--c1);display:block}
+.stat .label{color:#888;font-size:.9rem;text-transform:uppercase;letter-spacing:2px;margin-top:.5rem}
+footer{text-align:center;padding:3rem;border-top:1px solid color-mix(in srgb,var(--c1) 15%,transparent)}
+footer a{color:var(--c1);text-decoration:none}
+.back{position:fixed;top:1.5rem;left:1.5rem;color:var(--c1);text-decoration:none;font-size:.9rem;opacity:.7;transition:opacity .3s;z-index:100;background:color-mix(in srgb,var(--c2) 90%,#fff);padding:.5rem 1rem;border-radius:20px;border:1px solid color-mix(in srgb,var(--c1) 30%,transparent)}
+.back:hover{opacity:1}
+@media(max-width:768px){.grid{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<a href="index.html" class="back">← All Sites</a>
+<section class="hero">
+<div class="emoji">🥐</div>
+<h1>Golden Crust</h1>
+<p class="tagline">Baked with Love Since 1998</p>
+<p class="desc">Artisan sourdough, French pastries, custom cakes, and seasonal specialties.</p>
+<a href="#features" class="cta">Explore More</a>
+</section>
+<section class="features" id="features">
+<h2>What We Offer</h2>
+<div class="grid">
+<div class="card"><h3>Artisan Bread</h3><p>Delivering excellence through innovative solutions and dedicated expertise in artisan bread.</p></div>
+<div class="card"><h3>French Pastries</h3><p>Delivering excellence through innovative solutions and dedicated expertise in french pastries.</p></div>
+<div class="card"><h3>Custom Cakes</h3><p>Delivering excellence through innovative solutions and dedicated expertise in custom cakes.</p></div>
+<div class="card"><h3>Catering</h3><p>Delivering excellence through innovative solutions and dedicated expertise in catering.</p></div>
+</div>
+</section>
+<div class="stats">
+<div class="stat"><span class="num">500+</span><span class="label">Clients Served</span></div>
+<div class="stat"><span class="num">98%</span><span class="label">Satisfaction</span></div>
+<div class="stat"><span class="num">15+</span><span class="label">Years Experience</span></div>
+<div class="stat"><span class="num">24/7</span><span class="label">Support</span></div>
+</div>
+<footer><p>© 2025 Golden Crust. All rights reserved. | <a href="index.html">Back to Directory</a></p></footer>
+<script>
+document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',e=>{e.preventDefault();document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth'})})});
+const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.style.opacity='1';e.target.style.transform='translateY(0)'}})},{threshold:.1});
+document.querySelectorAll('.card,.stat').forEach(el=>{el.style.opacity='0';el.style.transform='translateY(30px)';el.style.transition='all 0.6s ease';obs.observe(el)});
+</script>
+</body>
+</html>
